@@ -6,10 +6,10 @@ Para este projeto, além de migrarmos do JSON para o JSON Server, vamos permitir
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Nicole Vitória Santos
+- Matrícula: 926915
+- Proposta de projeto escolhida: Confeitaria e doces.
+- Breve descrição sobre seu projeto: Um site para uma confeitaria que deseja vender seus doces, sobremesas e pães de forma online.
 
 **Prints do trabalho**
 
@@ -17,34 +17,38 @@ Para este projeto, além de migrarmos do JSON para o JSON Server, vamos permitir
 
 ```json
 {
-  "cidades": [
+  "produtos": [
     {
-      "id": 1,
-      "nome": "Paris",
-      "descricao": "Capital francesa famosa por arte, gastronomia e arquitetura icônica.",
-      "conteudo": "Paris oferece museus de classe mundial, boulevards arborizados e cafés charmosos. Ideal para quem busca história, cultura e experiências gastronômicas.",
-      "pais": "França",
-      "destaque": true,
-      "data": "2025-03-30",
-      "imagemPrincipal": "img/paris.jpg"
+      "id": "1",
+      "nome": "Cupcake de Morango",
+      "descCurta": "Um delicioso cupcake de morango, com massa fofinha de baunilha, recheio de geleia artesanal e cobertura aveludada!",
+      "descLonga": "O equilíbrio perfeito entre o doce marcante e o frescor autêntico da fruta. Este cupcake traz uma massa artesanal de baunilha texturizada e ultra úmida, recheada generosamente com uma geleia caseira cozida lentamente, feita inteiramente de morangos frescos e selecionados. Para finalizar com elegância, o topo recebe uma cobertura leve e cremosa de buttercream de morango natural, decorada artisticamente com um morango inteiro fresco no topo. Uma verdadeira explosão de sabores sofisticados a cada mordida.",
+      "imagem": "https://i.pinimg.com/736x/56/86/c0/5686c06a5dbf6179d7e0caae991f33d3.jpg",
+      "categoria": "Cupcakes",
+      "preco": 12.50,
+      "tags": ["morango", "artesanal", "frutas"],
+      "destaque": true      
     }
   ],
-  "atracoes": [
-    {
+  
+  "comentarios": [
+      {
       "id": 1,
-      "cidadeId": 1,
-      "nome": "Torre Eiffel",
-      "descricao": "Monumento símbolo de Paris com mirantes panorâmicos.",
-      "imagem": "img/atracoes/torre_eiffel.jpg"
+      "produtoId": 1,
+      "usuario": "Mariana",
+      "nota": 5,
+      "texto": "O melhor cupcake de morango que já comi na vida! A geleia de dentro não é muito doce, o que deixa o bolo perfeito e nada enjoativo.",
+      "data": "2026-05-12"
     }
   ]
 }
 ```
 
 << COLOQUE A IMAGEM DA HOME AQUI >>
+![Home Page](./images/home-page.jpeg)
 
 << COLOQUE A IMAGEM DA TELA DE DETALHES AQUI >>
-
+![Details Page](./images/details-page.jpeg)
 
 
 ## **Orientações Gerais**
